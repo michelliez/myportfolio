@@ -4,6 +4,7 @@ import music from './assets/Zigeunerweisen.mp3';
 import HomeAboutPage from './pages/HomeAboutPage';
 import AcademicExtracurricularsPage from './pages/AcademicExtracurricularsPage';
 import CreativePage from './pages/CreativePage';
+import AIProjectsPage from './pages/AIProjectsPage';
 import SkillsPage from './pages/SkillsPage';
 import ContactPage from './pages/ContactPage';
 
@@ -100,6 +101,7 @@ export default function App() {
       {currentPage === 'home' && <HomeAboutPage />}
       {currentPage === 'academic' && <AcademicExtracurricularsPage />}
       {currentPage === 'creative' && <CreativePage />}
+      {currentPage === 'ai' && <AIProjectsPage />}
       {currentPage === 'skills' && <SkillsPage />}
       {currentPage === 'contact' && <ContactPage />}
 
@@ -131,6 +133,7 @@ function Navigation({ currentPage, setCurrentPage }) {
     { id: 'home', label: 'Home & About' },
     { id: 'academic', label: 'Academic & Extracurriculars' },
     { id: 'creative', label: 'Creative' },
+    { id: 'ai', label: 'AI & ML' },
     { id: 'skills', label: 'Skills' },
     { id: 'contact', label: 'Contact' }
   ];
