@@ -25,12 +25,13 @@ export default function HomeAboutPage() {
         <div className="about-content">
           <div className="about-text">
             <p className="section-text">
-              Michelle Zhou studies Computer Engineering and Applied Mathematics at Columbia University's Fu Foundation School of Engineering and Applied Science (Class of 2029). 
-              
-              She is passionate about technology, and hopes to create medical devices in the future. 
-             
-              Currently, she researches at the Frank Lab and is a member of various math and engineering groups. 
-
+              I'm a Computer Science student at Columbia University's School of Engineering and Applied Science (SEAS) on the pre-health track, with interests at the intersection of technology, data, and healthcare. I'm particularly interested in how AI, machine learning, and computational tools can be applied to biomedical research and real-world healthcare problems.
+            </p>
+            <p className="section-text">
+              My experience spans data science and AI engineering in healthcare as well as computational biomedical research. Through my internship at Northwell Health, I've worked with healthcare data and AI systems, while my research in Columbia's Joachim Frank Lab has given me experience in computational structural biology and cryo-EM. These experiences have shaped my interest in using my technical background to better understand and improve healthcare.
+            </p>
+            <p className="section-text">
+              Outside of my coursework, I enjoy exploring new applications of AI and data science, conducting research, and learning more about medicine and healthcare.
             </p>
           </div>
           <div className="about-image">
@@ -45,18 +46,18 @@ export default function HomeAboutPage() {
         <div className="about-content">
           <div className="about-text">
             <p className="section-text">
-             Aside from STEM involvement, Michelle is an artist. She has been trained in visual arts for over 10 years and has created numerous paintings. Additionally, Michelle is a classically-trained violinist with over 14 years of experience and has performed in Carnegie Hall several times.
-
+              Aside from STEM involvement, Michelle is an artist. She has been trained in visual arts for over 10 years and has created numerous paintings. Additionally, Michelle is a classically-trained violinist with over 14 years of experience and has performed in Carnegie Hall several times.
             </p>
           </div>
           <div className="about-image">
-            <ImageWithCaption 
-              src={CarnegieHallPicture} 
-              alt="Carnegie Hall1" 
-              caption="Carnegie Hall" 
+            <ImageWithCaption
+              src={CarnegieHallPicture}
+              alt="Michelle Zhou at Carnegie Hall"
+              caption="Carnegie Hall"
             />
           </div>
         </div>
+
       </section>
     </div>
   );
