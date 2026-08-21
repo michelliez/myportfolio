@@ -147,6 +147,69 @@ body {
   font-size: 1rem;
 }
 
+.card-description + .card-description {
+  margin-top: 1rem;
+}
+
+.project-highlights {
+  margin: 1.25rem 0 0 1.25rem;
+  color: #bbb;
+}
+
+.project-highlights li {
+  margin-bottom: 0.65rem;
+  padding-left: 0.25rem;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.project-technology {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #444;
+  color: #ddd;
+  font-size: 0.8rem;
+}
+
+.project-impact {
+  margin-top: 1.5rem;
+  color: #ddd;
+}
+
+.project-demo {
+  margin-top: 1.75rem;
+}
+
+.project-demo-title {
+  margin-bottom: 0.75rem;
+  color: #ddd;
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.project-video {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  background: #000;
+  border: 1px solid #333;
+}
+
+.project-note {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
 /* Artwork Cards */
 .artwork-card {
   padding: 0;
