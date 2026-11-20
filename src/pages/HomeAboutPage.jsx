@@ -25,7 +25,7 @@ export default function HomeAboutPage() {
         <div className="about-content">
           <div className="about-text">
             <p className="section-text">
-              I'm a Computer Science student at Columbia University's School of Engineering and Applied Science (SEAS) on the pre-health track, with interests at the intersection of technology, data, and healthcare. I'm particularly interested in how AI, machine learning, and computational tools can be applied to biomedical research and real-world healthcare problems.
+              I'm a Computer Science student at Columbia University's School of Engineering and Applied Science (SEAS) minoring in Operations Research, interested in systems and machine learning.
             </p>
             <p className="section-text">
               My experience spans data science and AI engineering in healthcare as well as computational biomedical research. Through my internship at Northwell Health, I've worked with healthcare data and AI systems, while my research in Columbia's Joachim Frank Lab has given me experience in computational structural biology and cryo-EM. These experiences have shaped my interest in using my technical background to better understand and improve healthcare.
