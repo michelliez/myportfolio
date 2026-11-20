@@ -201,6 +201,32 @@ body {
   border: 1px solid #333;
 }
 
+.project-video-embed {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 1px solid #333;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.project-links a {
+  color: #ddd;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-bottom: 1px solid #555;
+}
+
+.project-links a:hover {
+  border-bottom-color: #ddd;
+}
+
 .project-note {
   margin-top: 1.25rem;
   padding-top: 1.25rem;
@@ -580,4 +606,8 @@ body {
 
 .card-link:hover .card {
   border-color: #999;
+}
+
+.grid.grid-stacked {
+  grid-template-columns: 1fr;
 }

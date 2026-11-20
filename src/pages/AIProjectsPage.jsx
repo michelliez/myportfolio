@@ -87,7 +87,7 @@ export default function AIProjectsPage() {
         <p className="section-text">
           This project demonstrates engineering infrastructure that safely integrates AI models with databases and automated reasoning workflows.
         </p>
-        <div className="grid">
+        <div className="grid grid-stacked">
           {aiEngineeringProjects.map((project, index) => (
             <ProjectCard key={index} {...project} />
           ))}
