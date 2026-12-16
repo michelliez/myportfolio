@@ -135,7 +135,7 @@ function Navigation({ currentPage, setCurrentPage }) {
     { id: 'home', label: 'Home & About' },
     { id: 'ai', label: 'AI & ML' },
     { id: 'software', label: 'Software Engineering' },
-    { id: 'academic', label: 'Academic & Extracurriculars' },
+    { id: 'academic', label: 'Research Papers & Extracurriculars' },
     { id: 'creative', label: 'Creative' },
     { id: 'skills', label: 'Skills' },
     { id: 'contact', label: 'Contact' }
