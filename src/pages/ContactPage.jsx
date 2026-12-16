@@ -1,28 +1,25 @@
-import React from 'react';
+import { SOCIALS } from '../components/Chrome';
 
 export default function ContactPage() {
-  const contactLinks = [
-    { label: 'Email', href: 'mailto:myz2110@columbia.edu' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/michelle-zhou-252119348/' }
-  ];
-
   return (
     <div className="page">
-      <section className="section">
-        <h2 className="section-title">Contact</h2>
-        <p className="section-text">
-          Please feel free to reach out through these channels!
-        </p>
+      <section className="contact">
+        <div className="dial" aria-hidden="true" />
+        <h1 className="contact-title">Socials/</h1>
+        <p className="contact-text">Please feel free to reach out through these channels!</p>
         <div className="contact-links">
-          {contactLinks.map((link, index) => (
+          {SOCIALS.map((link) => (
             <a
-              key={index}
+              key={link.label}
               href={link.href}
               target={link.href.startsWith('http') ? '_blank' : undefined}
               rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
               className="contact-link"
             >
-              {link.label}
+              <span className="contact-link-label">
+                {link.label}/<span className="contact-link-arrow" aria-hidden="true">↗</span>
+              </span>
+              <span className="contact-link-value">{link.value}</span>
             </a>
           ))}
         </div>

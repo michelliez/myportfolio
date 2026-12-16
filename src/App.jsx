@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import './App.css';
 import music from './assets/Zigeunerweisen.mp3';
 import HomeAboutPage from './pages/HomeAboutPage';
@@ -8,6 +8,7 @@ import AIProjectsPage from './pages/AIProjectsPage';
 import SoftwareEngineeringPage from './pages/SoftwareEngineeringPage';
 import SkillsPage from './pages/SkillsPage';
 import ContactPage from './pages/ContactPage';
+import { Navigation, PageHero, Footer, NAV_ITEMS } from './components/Chrome';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
@@ -97,8 +98,13 @@ export default function App() {
         onEnded={() => setIsPlaying(false)}
       />
       
-      <Navigation currentPage={currentPage} setCurrentPage={handlePageChange} />
-      
+      <Navigation currentPage={currentPage} onNavigate={handlePageChange} />
+
+      {currentPage !== 'home' && currentPage !== 'contact' && (
+        <PageHero title={NAV_ITEMS.find((item) => item.id === currentPage).label} />
+      )}
+
+      <main className="content">
       {currentPage === 'home' && <HomeAboutPage />}
       {currentPage === 'ai' && <AIProjectsPage />}
       {currentPage === 'software' && <SoftwareEngineeringPage />}
@@ -106,6 +112,9 @@ export default function App() {
       {currentPage === 'creative' && <CreativePage />}
       {currentPage === 'skills' && <SkillsPage />}
       {currentPage === 'contact' && <ContactPage />}
+      </main>
+
+      <Footer onNavigate={handlePageChange} />
 
       {(isPlaying || currentTime > 0) && (
         <div className={`audio-player ${showPlayer ? 'visible' : 'hidden'}`}>
@@ -125,51 +134,5 @@ export default function App() {
         </div>
       )}
     </div>
-  );
-}
-
-function Navigation({ currentPage, setCurrentPage }) {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  
-  const navItems = [
-    { id: 'home', label: 'Home & About' },
-    { id: 'ai', label: 'AI & ML' },
-    { id: 'software', label: 'Software Engineering' },
-    { id: 'academic', label: 'Research Papers & Extracurriculars' },
-    { id: 'creative', label: 'Creative' },
-    { id: 'skills', label: 'Skills' },
-    { id: 'contact', label: 'Contact' }
-  ];
-
-  const handleNavClick = (id) => {
-    setCurrentPage(id);
-    setIsMenuOpen(false); // Close menu after clicking
-  };
-
-  return (
-    <nav className="nav">
-      <button 
-        className="hamburger"
-        onClick={() => setIsMenuOpen(!isMenuOpen)}
-        aria-label="Toggle menu"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <ul className={`nav-list ${isMenuOpen ? 'open' : ''}`}>
-        {navItems.map(item => (
-          <li key={item.id}>
-            <button
-              onClick={() => handleNavClick(item.id)}
-              className={`nav-button ${currentPage === item.id ? 'active' : ''}`}
-            >
-              {item.label}
-            </button>
-          </li>
-        ))}
-      </ul>
-    </nav>
   );
 }

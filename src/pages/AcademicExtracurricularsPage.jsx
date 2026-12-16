@@ -24,7 +24,7 @@ function ProjectCard({ title, description, link, pdf }) {
     return (
       <div className="card paper-card">
         <h3 className="card-title">{title}</h3>
-        <ul className="project-highlights">
+        <ul className="project-highlights project-highlights-plain">
           {description.map((point) => (
             <li key={point}>{point}</li>
           ))}
@@ -75,36 +75,12 @@ export default function AcademicExtracurricularsPage() {
     }
   ];
 
-  const extracurricularProjects = [
-    {
-      title: 'Egleston Scholar',
-      description: 'Top 1% of Columbia Engineering.'
-    },
-    {
-      title: 'JADE',
-      description: 'Visited NYC tech & VC firms and developed a personal website using React/JavaScript.'
-    },
-    {
-      title: 'Columbia Quant Group Member',
-      description: 'Official Member (One of 14) of the Members Program.'
-    }
-  ];
-
   return (
     <div className="page">
       <section className="section">
-        <h2 className="section-title">Research Papers &amp; Extracurriculars</h2>
+        <h2 className="section-title">Research Papers</h2>
         <div className="grid grid-stacked">
           {academicProjects.map((project, index) => (
-            <ProjectCard key={index} {...project} />
-          ))}
-        </div>
-      </section>
-
-      <section className="section">
-        <h2 className="section-title">Extracurricular Activities</h2>
-        <div className="grid">
-          {extracurricularProjects.map((project, index) => (
             <ProjectCard key={index} {...project} />
           ))}
         </div>
